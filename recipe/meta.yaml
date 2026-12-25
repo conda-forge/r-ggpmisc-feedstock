@@ -3,7 +3,7 @@
 
 package:
   name: r-ggpmisc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 369334eb3eb7b87debee7325cde5ea5b72216b81c40c44df32857961411c9014
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
